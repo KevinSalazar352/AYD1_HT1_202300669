@@ -6,7 +6,7 @@ app.get('/', (req, res) => {
   res.json({
     nombre: 'Kevin Emmanuel Salazar Monterroso',
     carnet: '202300669',
-    cancion_favorita: 'PlayDate'
+    album_favorito: 'Cry Baby'
   });
 });
 
